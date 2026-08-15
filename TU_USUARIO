@@ -1,0 +1,7 @@
+cd fragancias-nanixhe-commerce
+git init
+git add .
+git commit -m "Initial e-commerce platform"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/fragancias-aroma-commerce.git
+git push -u origin main
